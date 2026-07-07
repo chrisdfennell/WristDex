@@ -10,7 +10,7 @@ name: Release
 # Repository secret  GARMIN_DEVELOPER_KEY
 #   Settings → Secrets and variables → Actions → Secrets → New repository secret.
 #   Base64-encode your developer key and paste the result:
-#     Windows : [Convert]::ToBase64String([IO.File]::ReadAllBytes("developer_key.der")) | Set-Clipboard
+#     Windows : [Convert]::ToBase64String([IO.File]::ReadAllBytes((Resolve-Path "developer_key.der"))) | Set-Clipboard
 #     Linux   : base64 -w0 developer_key.der
 #
 # The Connect IQ SDK itself does NOT need to be installed — the job runs inside a
