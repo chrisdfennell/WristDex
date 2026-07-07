@@ -1,0 +1,15 @@
+# Build output
+bin/
+*.prg
+*.iq
+*.debug.xml
+
+# Connect IQ developer signing key (never commit)
+*.der
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local Claude Code config
+.claude/
